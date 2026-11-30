@@ -12,3 +12,5 @@ screenshots/
 /docs/demo
 # AT traffic recorded on the phone (just modem-record): phone numbers, SMS
 /modem-records
+# Personal readme
+/readme
